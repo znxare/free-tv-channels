@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="docs/images/banner.svg" alt="Free TV India: 94 free live channels, old-TV style, for Android TV" width="100%">
+<img src="docs/images/banner.svg" alt="Free TV India: 106 free live channels, old-TV style, for Android TV" width="100%">
 
 # Free TV India 📺
 
 **A free, legal IPTV player that turns any Android TV, Google TV, Fire TV or projector into an old-school television.**<br>
-Press **▲ ▼** to flip through **94 free live Indian & international channels**: no login, no subscription, no ads in the app, no clutter.
+Press **▲ ▼** to flip through **106 free live Indian & international channels**: no login, no subscription, no ads in the app, no clutter.
 
 [![Download APK](https://img.shields.io/github/v/release/znxare/free-tv-channels?label=Download%20APK&style=for-the-badge&logo=android&color=FF9933&logoColor=white)](https://github.com/znxare/free-tv-channels/releases/latest/download/FreeTV.apk)
-[![Channels](https://img.shields.io/badge/channels-94-138808?style=for-the-badge&logo=youtubetv&logoColor=white)](docs/CHANNELS.md)
+[![Channels](https://img.shields.io/badge/channels-106-138808?style=for-the-badge&logo=youtubetv&logoColor=white)](docs/CHANNELS.md)
 [![Size](https://img.shields.io/badge/size-560%20KB-F5A623?style=for-the-badge)](#-why-its-so-light)
 [![Android TV](https://img.shields.io/badge/Android%20TV-5.0%2B-3DDC84?style=for-the-badge&logo=androidtv&logoColor=white)](#-install)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
@@ -42,18 +42,18 @@ Most "free TV" apps are heavy, full of pop-ups, or quietly stream pirated channe
 
 ## 📺 What's on
 
-**94 channels in 11 groups.** See the [full channel list →](docs/CHANNELS.md)
+**106 channels in 11 groups.** See the [full channel list →](docs/CHANNELS.md)
 
 | | Group | Highlights |
 |---|---|---|
-| 🏛️ | **Government** | DD News, DD India, Sansad TV 1 & 2, Vyas (UGC education) |
-| 🗞️ | **Hindi news** | Aaj Tak HD, ABP News, India TV, Zee News, NDTV India, News18 India, Times Now Navbharat, News Nation |
+| 🏛️ | **Government** | DD News, DD National, DD India, Sansad TV 1 & 2, Vyas (UGC education) |
+| 🗞️ | **Hindi news** | Aaj Tak HD, ABP News, India TV, Zee News, NDTV India, News18 India, TV9 Bharatvarsh, Republic Bharat, Times Now Navbharat, News Nation |
 | 📰 | **English news** | NDTV 24x7, India Today, WION, Republic TV, CNN-News18, Times Now |
 | 📈 | **Business** | CNBC-TV18, CNBC Awaaz, ET Now, NDTV Profit, BT TV |
 | 🌍 | **World news** | Al Jazeera, DW, France 24, Reuters, NBC News NOW |
 | 🪔 | **Devotional** | Aastha, Aastha Bhajan, Vedic, Channel Divya, Hare Krsna TV |
-| 🎵 | **Music** | 9XM, 9X Jalwa, B4U Music, Zoom, YRF Music, Shemaroo Filmi Gaane |
-| 🎬 | **Movies** | Zee Cine Classic, Zee Dil Se, Zee South Flix, Shemaroo Bollywood, Kadak |
+| 🎵 | **Music** | 9XM, 9X Jalwa, 9X Jhakaas, 9X Tashan, B4U Music, Zoom, YRF Music, Shemaroo Filmi Gaane |
+| 🎬 | **Movies** | Zee Cine Classic, Zee Dil Se, Zee South Flix, Shemaroo Bollywood, Kadak, Bhojpuri Cinema |
 | 🎭 | **Entertainment** | Shemaroo TV, Dangal, Aap Ki Adalat, Mr Bean, Red Bull TV, Tastemade |
 | 🦁 | **Knowledge** | History TV18, BBC Earth, Travelxp, Love Nature, WildEarth, MagellanTV |
 | 🧸 | **Kids** | Moonbug Kids, Mr Bean Animated, Ryan and Friends, Epic Kids, The Jungle Book |

@@ -1,169 +1,181 @@
 # 📺 Channel list
 
-> **94 free live channels**, all from official, free-to-air broadcaster streams. This page is generated from [`channels.json`](../channels.json), the same file the app reads.
+> **106 free live channels**, all from official, free-to-air broadcaster streams. This page is generated from [`channels.json`](../channels.json), the same file the app reads.
 
 | Group | Channels | Numbers |
 |---|---:|---|
-| 🏛️ [Government](#government) | 5 | 1–5 |
-| 🗞️ [Hindi news](#hindi-news) | 13 | 6–18 |
-| 📰 [English news](#english-news) | 8 | 19–26 |
-| 📈 [Business](#business) | 6 | 27–32 |
-| 🌍 [World news](#world-news) | 5 | 33–37 |
-| 🪔 [Devotional](#devotional) | 6 | 38–43 |
-| 🎵 [Music](#music) | 7 | 44–50 |
-| 🎬 [Movies](#movies) | 8 | 51–58 |
-| 🎭 [Entertainment](#entertainment) | 13 | 59–71 |
-| 🦁 [Knowledge](#knowledge) | 16 | 72–87 |
-| 🧸 [Kids](#kids) | 7 | 88–94 |
+| 🏛️ [Government](#government) | 6 | 1–6 |
+| 🗞️ [Hindi news](#hindi-news) | 19 | 7–25 |
+| 📰 [English news](#english-news) | 8 | 26–33 |
+| 📈 [Business](#business) | 6 | 34–39 |
+| 🌍 [World news](#world-news) | 5 | 40–44 |
+| 🪔 [Devotional](#devotional) | 6 | 45–50 |
+| 🎵 [Music](#music) | 9 | 51–59 |
+| 🎬 [Movies](#movies) | 11 | 60–70 |
+| 🎭 [Entertainment](#entertainment) | 13 | 71–83 |
+| 🦁 [Knowledge](#knowledge) | 16 | 84–99 |
+| 🧸 [Kids](#kids) | 7 | 100–106 |
 
 ## Government
 
 | No. | Channel |
 |---:|---|
 | 1 | DD News |
-| 2 | DD India |
-| 3 | Sansad TV 1 |
-| 4 | Sansad TV 2 |
-| 5 | Vyas (UGC education) |
+| 2 | DD National |
+| 3 | DD India |
+| 4 | Sansad TV 1 |
+| 5 | Sansad TV 2 |
+| 6 | Vyas (UGC education) |
 
 ## Hindi news
 
 | No. | Channel |
 |---:|---|
-| 6 | Aaj Tak HD |
-| 7 | ABP News |
-| 8 | India TV |
-| 9 | Zee News |
-| 10 | NDTV India |
-| 11 | News18 India |
-| 12 | Zee Bharat |
-| 13 | Good News Today |
-| 14 | Times Now Navbharat |
-| 15 | News Nation |
-| 16 | News18 Bihar Jharkhand |
-| 17 | Zee Bihar Jharkhand |
-| 18 | India TV Speed News |
+| 7 | Aaj Tak HD |
+| 8 | ABP News |
+| 9 | India TV |
+| 10 | Zee News |
+| 11 | NDTV India |
+| 12 | News18 India |
+| 13 | Zee Bharat |
+| 14 | Good News Today |
+| 15 | Times Now Navbharat |
+| 16 | News Nation |
+| 17 | News18 Bihar Jharkhand |
+| 18 | Zee Bihar Jharkhand |
+| 19 | India TV Speed News |
+| 20 | TV9 Bharatvarsh |
+| 21 | Republic Bharat |
+| 22 | Bharat24 |
+| 23 | Bharat Express |
+| 24 | India Daily Live |
+| 25 | ABP Ganga |
 
 ## English news
 
 | No. | Channel |
 |---:|---|
-| 19 | NDTV 24x7 |
-| 20 | India Today |
-| 21 | WION |
-| 22 | Republic TV |
-| 23 | CNN News18 |
-| 24 | News9 Live |
-| 25 | Mirror Now |
-| 26 | Times Now |
+| 26 | NDTV 24x7 |
+| 27 | India Today |
+| 28 | WION |
+| 29 | Republic TV |
+| 30 | CNN News18 |
+| 31 | News9 Live |
+| 32 | Mirror Now |
+| 33 | Times Now |
 
 ## Business
 
 | No. | Channel |
 |---:|---|
-| 27 | CNBC TV18 |
-| 28 | CNBC TV18 Prime HD |
-| 29 | CNBC Awaaz |
-| 30 | BT TV |
-| 31 | ET Now |
-| 32 | NDTV Profit |
+| 34 | CNBC TV18 |
+| 35 | CNBC TV18 Prime HD |
+| 36 | CNBC Awaaz |
+| 37 | BT TV |
+| 38 | ET Now |
+| 39 | NDTV Profit |
 
 ## World news
 
 | No. | Channel |
 |---:|---|
-| 33 | Al Jazeera English |
-| 34 | DW News |
-| 35 | France 24 English |
-| 36 | Reuters TV |
-| 37 | NBC News NOW |
+| 40 | Al Jazeera English |
+| 41 | DW News |
+| 42 | France 24 English |
+| 43 | Reuters TV |
+| 44 | NBC News NOW |
 
 ## Devotional
 
 | No. | Channel |
 |---:|---|
-| 38 | Aastha |
-| 39 | Aastha Bhajan |
-| 40 | Aastha Prime |
-| 41 | Vedic |
-| 42 | Channel Divya |
-| 43 | Hare Krsna TV |
+| 45 | Aastha |
+| 46 | Aastha Bhajan |
+| 47 | Aastha Prime |
+| 48 | Vedic |
+| 49 | Channel Divya |
+| 50 | Hare Krsna TV |
 
 ## Music
 
 | No. | Channel |
 |---:|---|
-| 44 | B4U Music |
-| 45 | Zoom |
-| 46 | YRF Music |
-| 47 | Shemaroo Filmi Gaane |
-| 48 | 9XM |
-| 49 | 9X Jalwa |
-| 50 | Epic Music Digital |
+| 51 | B4U Music |
+| 52 | Zoom |
+| 53 | YRF Music |
+| 54 | Shemaroo Filmi Gaane |
+| 55 | 9XM |
+| 56 | 9X Jalwa |
+| 57 | 9X Jhakaas |
+| 58 | 9X Tashan |
+| 59 | Epic Music Digital |
 
 ## Movies
 
 | No. | Channel |
 |---:|---|
-| 51 | Zee Cine Classic |
-| 52 | Zee Dil Se |
-| 53 | Zee South Flix |
-| 54 | Zee Horror Nights |
-| 55 | Kadak |
-| 56 | The Movie Club |
-| 57 | Shemaroo Bollywood |
-| 58 | Pocket Films |
+| 60 | Zee Cine Classic |
+| 61 | Zee Dil Se |
+| 62 | Zee South Flix |
+| 63 | Zee Horror Nights |
+| 64 | Kadak |
+| 65 | The Movie Club |
+| 66 | Shemaroo Bollywood |
+| 67 | Pocket Films |
+| 68 | Bhojpuri Cinema |
+| 69 | B4U Bhojpuri |
+| 70 | Shubh Cinema TV |
 
 ## Entertainment
 
 | No. | Channel |
 |---:|---|
-| 59 | Zee Comedy Nation |
-| 60 | Shemaroo TV |
-| 61 | Shemaroo Umang |
-| 62 | Dangal TV |
-| 63 | Dangal 2 |
-| 64 | India TV Aap Ki Adalat |
-| 65 | NDTV Good Times |
-| 66 | Pitaara |
-| 67 | Zee World (Zee shows in English) |
-| 68 | Red Bull TV |
-| 69 | Tastemade |
-| 70 | Mr Bean Live Action |
-| 71 | Outdoor Channel |
+| 71 | Zee Comedy Nation |
+| 72 | Shemaroo TV |
+| 73 | Shemaroo Umang |
+| 74 | Dangal TV |
+| 75 | Dangal 2 |
+| 76 | India TV Aap Ki Adalat |
+| 77 | NDTV Good Times |
+| 78 | Pitaara |
+| 79 | Zee World (Zee shows in English) |
+| 80 | Red Bull TV |
+| 81 | Tastemade |
+| 82 | Mr Bean Live Action |
+| 83 | Outdoor Channel |
 
 ## Knowledge
 
 | No. | Channel |
 |---:|---|
-| 72 | History TV18 HD |
-| 73 | History TV18 Hindi |
-| 74 | Travelxp HD |
-| 75 | DocuBay TV |
-| 76 | Love Nature |
-| 77 | Real Wild |
-| 78 | WildEarth |
-| 79 | Terra Mater WILD |
-| 80 | NatureTime |
-| 81 | INWILD |
-| 82 | History Hit |
-| 83 | Xplore TV |
-| 84 | INTRAVEL |
-| 85 | BBC Earth |
-| 86 | MagellanTV Now |
-| 87 | Love Pets |
+| 84 | History TV18 HD |
+| 85 | History TV18 Hindi |
+| 86 | Travelxp HD |
+| 87 | DocuBay TV |
+| 88 | Love Nature |
+| 89 | Real Wild |
+| 90 | WildEarth |
+| 91 | Terra Mater WILD |
+| 92 | NatureTime |
+| 93 | INWILD |
+| 94 | History Hit |
+| 95 | Xplore TV |
+| 96 | INTRAVEL |
+| 97 | BBC Earth |
+| 98 | MagellanTV Now |
+| 99 | Love Pets |
 
 ## Kids
 
 | No. | Channel |
 |---:|---|
-| 88 | Epic Kids |
-| 89 | The Jungle Book |
-| 90 | Moonbug Kids |
-| 91 | Kartoon Channel! |
-| 92 | ToonGoggles |
-| 93 | Mr Bean Animated |
-| 94 | Ryan and Friends |
+| 100 | Epic Kids |
+| 101 | The Jungle Book |
+| 102 | Moonbug Kids |
+| 103 | Kartoon Channel! |
+| 104 | ToonGoggles |
+| 105 | Mr Bean Animated |
+| 106 | Ryan and Friends |
 
 ---
 
