@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Free TV India: 94 free live channels, old-TV style, for Android TV">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Free TV India: 106 free live channels, old-TV style, for Android TV">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#17130e"/>
@@ -32,7 +32,7 @@
 
   <!-- text -->
   <text x="460" y="165" font-family="'Segoe UI', Arial, sans-serif" font-size="76" font-weight="800" fill="#FFFFFF">Free TV <tspan fill="#F5A623">India</tspan></text>
-  <text x="463" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="#d8d2c6">94 free live channels · old-TV style · for Android TV</text>
+  <text x="463" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="#d8d2c6">106 free live channels · old-TV style · for Android TV</text>
   <g font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600">
     <rect x="463" y="250" width="150" height="40" rx="20" fill="#FF9933"/>
     <text x="538" y="276" text-anchor="middle" fill="#2b1500">▲ ▼  Surf</text>
